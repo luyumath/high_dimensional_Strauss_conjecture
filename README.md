@@ -61,7 +61,7 @@ s=\frac{25}{6}-\frac{2}{p-1},\qquad
 \rho_1=\frac{10p(p-1)}{p+1}.
 ```
 
-There is a global energy solution $u$ satisfying (1.3) and the same support bound as in Theorem 1.1. For every $T>0$,
+There exists a global energy solution $u$ satisfying (1.3) and the same support bound as in Theorem 1.1. For every $T>0$,
 
 ```math
 u\in C([0,T];H^{s+1})\cap C^1([0,T];H^s).
