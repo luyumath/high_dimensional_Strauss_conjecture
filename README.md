@@ -9,7 +9,7 @@
 
 <sup>∗</sup> Yu Lu is the corresponding author.
 
-> **Manuscript and proofs.** [Read the paper (PDF)](paper/xistence%20and%20nonuniqueness%20of%20global%20weak%20solutions%20in%20the%20high-dimensional%20Strauss%20conjecture.pdf) · [Browse the Lean 4 source](lean%20code/) · [Reproduce the verification](lean%20code/README.md#verify-the-proofs)
+> **Manuscript and proofs.** [Read the paper (PDF)](paper/high_dimensional_Strauss_conjecture.pdf) · [Browse the Lean 4 source](lean%20code/) · [Reproduce the verification](lean%20code/README.md#verify-the-proofs)
 
 ## Abstract
 
