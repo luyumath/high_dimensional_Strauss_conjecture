@@ -39,7 +39,7 @@ Let $V$ be the free wave with initial data $(f,g)$. A global weak solution satis
 ```math
 \begin{gathered}
 u\in C(I;L^p\cap W^{1,q})\cap C^1(I;L^q),\\
-\operatorname{supp}u(t,\cdot)\subseteq \overline{B}(0,t+R_0)\qquad(t\ge 0).
+\mathrm{supp}u(t,\cdot)\subseteq \overline{B}(0,t+R_0)\qquad(t\ge 0).
 \end{gathered}
 ```
 
