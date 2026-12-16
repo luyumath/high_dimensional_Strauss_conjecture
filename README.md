@@ -34,7 +34,7 @@ p_{\mathrm{conf}}=1+\frac{4}{n-1},\qquad q=\frac{2p}{p+1},\qquad \partial=(\part
 
 Let $V$ be the free wave with initial data $(f,g)$. A global weak solution satisfies the integral identity (1.3) in the paper, with $`W|u|^p`$ in place of $`|u|^p`$ in the weighted case.
 
-**Theorem 1.1 (Existence and nonuniqueness of global weak solutions).** Suppose $n\ge 11$, $p>p_{\mathrm{conf}}$ and $W=1$. There are infinitely many global weak solutions with the same initial data. Each satisfies
+**Theorem 1.1 (Existence and nonuniqueness of global weak solutions).** Suppose $n\ge 11$, $p>p_{\mathrm{conf}}$ and $W=1$. There are infinitely many global weak solutions with the same initial data. Each of these solutions satisfies
 
 ```math
 \begin{gathered}
@@ -51,7 +51,7 @@ For every $T>0$, the same constant $C_T$ works for the entire family and all adm
 \le C_T\varepsilon^p.
 ```
 
-If $f=g=0$, all these solutions can be chosen nonnegative and nontrivial.
+If $f=g=0$, all these solutions can be chosen to be nonnegative and nontrivial.
 
 **Theorem 1.2 (Global existence for general small data in ten dimensions).** Suppose $n=10$, $2\le p\le 3$ and $W=1$. Set
 
