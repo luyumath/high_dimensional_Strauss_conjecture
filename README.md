@@ -13,7 +13,7 @@
 
 ## Abstract
 
-We study the Cauchy problem for the semilinear wave equation $\square u=|u|^p$ with small initial data in high dimensions. For arbitrary fixed real-valued functions $f,g\in C_c^\infty(B(0,R_0))$, we prescribe $(u,\partial_tu)|_{t=0}=\ve(f,g)$ with $\ve>0$ sufficiently small. When $n\ge11$ and $p>partial_{\mathrm{conf}}=1+\frac{4}{n-1}$, we prove that the same initial data give rise to infinitely many global weak solutions. These solutions are supported in $|x|\le t+R_0$ and belong to $C_t(L^p\cap W^{1,q})\cap C_t^1L^q$, where $q=\frac{2p}{p+1}$. For zero initial data, infinitely many of them are nonnegative and nontrivial. For radial initial data, uncountably many of them are nonradial at every positive time. The difficulty in high dimensions is that, even for smooth $u$, the higher derivatives of $|u|^p$ required in the energy estimates may fail to exist near the zeros of $u$. Starting with a supersolution $w$ with the prescribed data, we successively add nonnegative corrections in small space-time cylinders. At each step we preserve $\square w-|w|^p\ge0$ and reduce the weighted spatial integral of the error by a fixed factor. Absolute summability of the corrections in $C([0,T];L^p)$ yields a global weak solution. This construction also applies to $\square u=\la{x}^{-a}(1+t)^{-b}|u|^p$ with $a,b\ge0$. For $n=10$ and $2\le p\le3$, we combine estimates for real powers along coordinate lines with Strichartz estimates to obtain a global energy solution of the unweighted equation and prove uniqueness in a specified class of Duhamel solutions. Together with earlier results, these theorems complete the proof of the existence of global weak solutions for $p>p_S(n)$ in the high-dimensional Strauss conjecture.
+We study the Cauchy problem for the semilinear wave equation $`\square u=|u|^p`$ with small initial data in high dimensions. For arbitrary fixed real-valued functions $f,g\in C_c^\infty(B(0,R_0))$, we prescribe $`(u,\partial_tu)|_{t=0}=\varepsilon(f,g)`$ with $\varepsilon>0$ sufficiently small. When $n\ge11$ and $p>p_{\mathrm{conf}}=1+\frac{4}{n-1}$, we prove that the same initial data give rise to infinitely many global weak solutions. These solutions are supported in $`|x|\le t+R_0`$ and belong to $C_t(L^p\cap W^{1,q})\cap C_t^1L^q$, where $q=\frac{2p}{p+1}$. For zero initial data, infinitely many of them are nonnegative and nontrivial. For radial initial data, uncountably many of them are nonradial at every positive time. The difficulty in high dimensions is that, even for smooth $u$, the higher derivatives of $`|u|^p`$ required in the energy estimates may fail to exist near the zeros of $u$. Starting with a supersolution $w$ with the prescribed data, we successively add nonnegative corrections in small space-time cylinders. At each step we preserve $`\square w-|w|^p\ge0`$ and reduce the weighted spatial integral of the error by a fixed factor. Absolute summability of the corrections in $C([0,T];L^p)$ yields a global weak solution. This construction also applies to $`\square u=\langle x\rangle^{-a}(1+t)^{-b}|u|^p`$ with $a,b\ge0$. For $n=10$ and $2\le p\le3$, we combine estimates for real powers along coordinate lines with Strichartz estimates to obtain a global energy solution of the unweighted equation and prove uniqueness in a specified class of Duhamel solutions. Together with earlier results, these theorems complete the proof of the existence of global weak solutions for $p>p_S(n)$ in the high-dimensional Strauss conjecture.
 
 ## Main theorems
 
@@ -32,14 +32,14 @@ Fix real-valued $f,g\in C_c^\infty(\mathbb{R}^n)$ and choose $R_0>0$ with both s
 p_{\mathrm{conf}}=1+\frac{4}{n-1},\qquad q=\frac{2p}{p+1},\qquad \partial=(\partial_t,\nabla_x).
 ```
 
-Let $V$ be the free wave with initial data $(f,g)$. A global weak solution satisfies the integral identity (1.3) in the paper, with $W|u|^p$ in place of $|u|^p$ in the weighted case.
+Let $V$ be the free wave with initial data $(f,g)$. A global weak solution satisfies the integral identity (1.3) in the paper, with $`W|u|^p`$ in place of $`|u|^p`$ in the weighted case.
 
 **Theorem 1.1 (Existence and nonuniqueness of global weak solutions).** Suppose $n\ge 11$, $p>p_{\mathrm{conf}}$ and $W=1$. There are infinitely many global weak solutions with the same initial data. Each satisfies
 
 ```math
 \begin{gathered}
 u\in C(I;L^p\cap W^{1,q})\cap C^1(I;L^q),\\
-\mathrm{supp}\,u(t,\cdot)\subseteq \overline{B}(0,t+R_0)\qquad(t\ge 0).
+\operatorname{supp}u(t,\cdot)\subseteq \overline{B}(0,t+R_0)\qquad(t\ge 0).
 \end{gathered}
 ```
 
