@@ -9,7 +9,7 @@
 
 <sup>∗</sup> Yu Lu is the corresponding author.
 
-> **Manuscript and proofs.** [Read the paper (PDF)](paper/high_dimensional_Strauss_conjecture.pdf) · [Browse the Lean 4 source](lean%20code/) · [Reproduce the verification](lean%20code/README.md#verify-the-proofs)
+> **Working draft.** We have completed a first round of manual revisions to the manuscript. The current draft presents the construction and the estimates in sufficient detail for readers to check the proof step by step. The revised paper will be posted on arXiv shortly.
 
 ## Abstract
 
